@@ -26,12 +26,20 @@ Python · pygame · Tiled (CSV level layers) · single-player, offline
 
 ---
 
+## Web Demo
+
+[Open the web demo](https://fw-global-orpin.vercel.app/demos/2d-mario/index.html) to play it in the browser.
+
+## Origin
+
+The project started from a public tutorial (Clear Code's 2D Mario-style platformer) and was extended with a title screen, HUD, parallax backdrop, particle effects, menus, scoring and a browser build.
+
 ## Product at a Glance
 
 | | |
 |---|---|
 | **What it is** | A single-player side-scrolling platformer with a world map |
-| **Platform** | Desktop (Python and pygame); runs locally, no network |
+| **Platform** | Desktop (Python and pygame), plus a browser build |
 | **Content** | 3 playable levels; map nodes 4 to 6 are locked placeholders |
 | **Gameplay** | Run, jump, collect coins, stomp patrolling enemies, reach the goal flag |
 | **Presentation** | Title screen, HUD, parallax backdrop, particles, pause menu, result and game-over screens |
@@ -97,13 +105,13 @@ Details: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
 
 More: [docs/ENGINEERING_CHALLENGES.md](docs/ENGINEERING_CHALLENGES.md).
 
-## Status & Scope
+## Scope
 
 - **Real:** the playable game, three levels, scoring, menus and effects shown above.
 - **Rule-based:** enemy behaviour is scripted patrol. There is no AI or machine learning.
 - **Placeholder:** map nodes 4 to 6 are locked and have no level.
-- **Not included:** saves (progress lasts for the session), settings menu, online or multiplayer features, a web build.
-- Runs locally on a desktop; it must be started from its code directory because assets load by relative path.
+- **Not included:** saves (progress lasts for the session), settings menu, online or multiplayer features.
+- The desktop version must be started from its code directory because assets load by relative path.
 
 ## Documentation
 
