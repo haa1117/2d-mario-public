@@ -10,6 +10,7 @@ Python · pygame · Tiled (CSV level layers) · single-player, offline
 ![pygame](https://img.shields.io/badge/pygame-2.6-2C8E3C)
 ![Tiled](https://img.shields.io/badge/Tiled-level%20editor-1E90FF)
 ![Desktop](https://img.shields.io/badge/Desktop-local%20app-555555)
+![For sale](https://img.shields.io/badge/Product-For%20sale-7C4DFF)
 
 <table>
   <tr>
@@ -18,7 +19,7 @@ Python · pygame · Tiled (CSV level layers) · single-player, offline
     <td><img src="assets/screenshots/2d-mario-level-complete.webp" width="300" alt="Level complete card with coin, stomp and time rows, score and stars" /></td>
   </tr>
 </table>
-<sub>Screenshots are real captures of a local build running on fictional demo data.</sub>
+<sub>Screenshots are real captures of a local build running on fictional sample data.</sub>
 
 <img src="assets/2d-mario-gameplay.gif" width="480" alt="Short looping gameplay clip: running, collecting coins, stomping an enemy and reaching the goal" />
 
@@ -26,9 +27,17 @@ Python · pygame · Tiled (CSV level layers) · single-player, offline
 
 ---
 
-## Web Demo
+<!-- fw-sale:start -->
+## Reach & Availability
 
-[Open the web demo](https://fw-global-orpin.vercel.app/demos/2d-mario/index.html) to play it in the browser.
+| | |
+|---|---|
+| **Product sale** | This is a Future Watch product and it is **available to buy or license** for your own business. [Ask about buying 2D Mario](https://futurewatch.co/contact?type=product&ref=2d-mario) or email [hassanalialvi1117@gmail.com](mailto:hassanalialvi1117@gmail.com). |
+<!-- fw-sale:end -->
+
+## Live link
+
+[Open 2D Mario](https://fw-global-orpin.vercel.app/demos/2d-mario/index.html) to play it in the browser.
 
 ## Origin
 
